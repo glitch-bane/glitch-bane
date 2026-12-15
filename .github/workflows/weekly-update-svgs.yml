@@ -2,9 +2,8 @@ name: Weekly Update of Kernel Uptime SVGs
 
 on:
   schedule:
-    # RUNS EVERY MONDAY AT 10AM EST (15 UTC)
-    - cron: '0 2 * * 1'
-      timezone: 'America/New_York'
+    # RUNS EVERY MONDAY AT 2:13 AM EST (7:13 AM UTC)
+    - cron: '13 7 * * 1'
   workflow_dispatch:
 
 permissions:
